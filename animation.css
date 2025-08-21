@@ -1,0 +1,70 @@
+body{
+  background-color: #333;
+}
+
+.box{
+  background-color: orange;
+  width: 200px;
+  height: 200px;
+  position: relative;
+
+  /* inmation properties */
+  animation-name: myanimation;
+  animation-duration: 5s;
+  animation-iteration-count: infinite; 
+  animation-delay: 3s;
+  animation-direction: normal;
+  /* animation-direction: reverse; */
+  /* animation-direction: alternate; */
+  /* animation-direction: alternate-reverse; */
+  /* animation-direction: forwards; */
+  animation-fill-mode: both;
+  animation-timing-function: ease-in;
+  animation-timing-function: linear;
+}
+
+/* 
+
+@keyframes myanimation{
+  from{background-color:orangered; left: 0px;}
+  to{background-color: blueviolet;left: 330px;}
+} */
+
+/* @keyframes myanimation{
+  0%{background-color:orangered; left: 0px;}
+  100%{background-color: blueviolet;left: 330px;}
+} */
+
+@keyframes myanimation{
+  0%{
+    background-color: aliceblue;
+    left: 0px;
+    top: 0px;
+    border-radius: 0 0 0 0 ;
+  }
+  25%{
+    background-color: rgb(13, 59, 99);
+    left: 0500px;
+    top: 0px;
+    border-radius: 50% 0 0 0 ;
+  }
+  50%{
+    background-color: rgb(13, 93, 37);
+    left: 500px;
+    top: 300px;
+    border-radius: 50% 50% 0 0;
+  }
+  75%{
+    background-color: rgb(61, 224, 25);
+    left: 0px;
+    top: 300px;
+    border-radius: 50% 50% 50% 0;
+  }
+  100%{
+    background-color: rgb(167, 132, 17);
+    left: 0px;
+    top: 0px;
+    border-radius: 50% 50% 50% 50%;
+  }
+
+}
